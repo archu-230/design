@@ -1,0 +1,138 @@
+body{
+  margin: 0;
+  background-image: url(./tree.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+.main{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.title{
+  color: orangered;
+  font-size: 30px;
+}
+
+.home{
+  color: white;
+  cursor: pointer;
+}
+
+.search{
+  display: flex;
+  gap: 5px;
+}
+
+.box{
+  background-color: black;   
+  border: 1px solid rgb(225, 180, 234);
+  border-radius: 5px;
+  padding: 5px;
+  color: white;
+}
+
+.content{
+  color: white;
+}
+
+.btn{
+  background-color: orangered;
+  color: black;
+  border-radius: 5px;
+  width: 180px;
+  padding: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.middle{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 40px;
+}
+
+/* FORM */
+.form{
+  height: auto;
+  width: 250px;
+  padding: 20px;
+  background-color: black;  
+  color: white;
+  border-radius: 5px;
+}
+
+.bi{
+  padding: 10px;
+}
+
+.black{
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  padding: 5px;
+  width: 100%;
+}
+
+.login{
+  text-align: center;
+}
+
+.here{
+  border: 1px solid white;  
+  text-align: center; 
+  background-color: white;
+  border-radius: 5px;
+  color:rgb(174, 116, 49);
+}
+
+.color{
+  font-size: 40px;
+}
+
+/* ------------------ MOBILE RESPONSIVE ------------------ */
+
+@media (max-width: 768px){
+
+  .main{
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .home{
+    display: block;
+  }
+
+  .search{
+    justify-content: center;
+  }
+
+  .middle{
+    flex-direction: column;
+    padding: 50px 20px;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .color{
+    font-size: 28px;
+  }
+
+  .btn{
+    width: 150px;
+  }
+
+  .form{
+    width: 90%;
+    max-width: 300px;
+  }
+}
